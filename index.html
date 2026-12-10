@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1117">
+  <meta name="description" content="Electronics engineering project portfolio — embedded systems, instrumentation, power electronics and PCB design.">
+  <title>Electronics Lab | Project Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="js/site-config.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Go to homepage">
+        <span class="brand-mark" aria-hidden="true">⌁</span>
+        <span id="brand-name">YOUR NAME</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="top-cta" href="#projects">Explore work <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> ELECTRONICS ENGINEERING PORTFOLIO</div>
+          <h1>Ideas into circuits.<br><span>Circuits into reality.</span></h1>
+          <p class="hero-description" id="hero-intro">A collection of electronics projects, experiments and designs — from the first schematic to the final working prototype.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Browse projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#about">A little about me</a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-number" id="project-count">03</span><span class="meta-label">PROJECT EXAMPLES</span></div>
+            <div class="meta-divider"></div>
+            <div><span class="meta-number">01</span><span class="meta-label">ENGINEERING MINDSET</span></div>
+            <div class="meta-divider"></div>
+            <div><span class="meta-number">∞</span><span class="meta-label">THINGS TO BUILD</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Decorative electronics circuit illustration">
+          <div class="visual-grid"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="chip chip-main"><span class="chip-pin pin-a"></span><span class="chip-pin pin-b"></span><span class="chip-pin pin-c"></span><span class="chip-pin pin-d"></span><div class="chip-inner"><span class="chip-symbol">μ</span><span class="chip-caption">CONTROL / PROCESS / CREATE</span></div></div>
+          <div class="floating-tag tag-top"><span class="tag-dot"></span> SYSTEM READY</div>
+          <div class="floating-tag tag-bottom"><span class="tag-icon">⌁</span> DESIGN · BUILD · TEST</div>
+          <svg class="circuit-lines" viewBox="0 0 560 470" role="img" aria-label="Decorative circuit traces"><path d="M12 84H125V132H170M390 68H474V130H540M25 345H115V300H178M390 360H455V315H540M280 8V72M280 398V460"/><circle cx="12" cy="84" r="4"/><circle cx="540" cy="130" r="4"/><circle cx="25" cy="345" r="4"/><circle cx="540" cy="315" r="4"/><circle cx="280" cy="8" r="4"/><circle cx="280" cy="460" r="4"/></svg>
+          <div class="visual-code">VCC <span>3.3V</span><br>CLK <span>80MHz</span><br>IO <span>READY</span></div>
+        </div>
+        <div class="hero-bottom-note"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+      </section>
+
+      <section class="focus-strip section-wrap" aria-label="Areas of interest">
+        <span class="strip-label">AREAS OF INTEREST</span>
+        <div class="focus-items"><span>Embedded Systems</span><i></i><span>Power Electronics</span><i></i><span>Instrumentation</span><i></i><span>PCB Design</span></div>
+      </section>
+
+      <section class="projects-section section-wrap" id="projects">
+        <div class="section-heading">
+          <div><div class="eyebrow">SELECTED WORK <span class="eyebrow-line"></span></div><h2>Projects & <span>experiments.</span></h2><p>Explore the build process, technical details and design files.</p></div>
+          <div class="project-index">01 <span>/</span> PROJECT ARCHIVE</div>
+        </div>
+        <div class="project-tools">
+          <div class="filter-list" id="filter-list" aria-label="Filter projects"></div>
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects"><kbd>⌘ K</kbd></label>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden><span class="empty-icon">⌕</span><h3>No matching projects</h3><p>Try another search term or category.</p></div>
+        <div class="section-footnote"><span class="footnote-line"></span><span>MORE BUILDS WILL BE ADDED AS THEY HAPPEN</span><span class="footnote-line"></span></div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-visual">
+          <div class="about-card-grid"></div>
+          <div class="about-symbol">∿</div>
+          <div class="about-caption"><span>FIG. 01</span><span>THE ENGINEERING PROCESS</span></div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">BEHIND THE PROJECTS <span class="eyebrow-line"></span></div>
+          <h2>Curiosity is the<br><span>starting point.</span></h2>
+          <p id="about-text">I enjoy understanding how things work, turning concepts into practical circuits and documenting what I learn along the way. This space brings my experiments, designs and technical notes together.</p>
+          <div class="skill-groups">
+            <div><span class="skill-heading">DESIGN & SIMULATION</span><p id="skills-design">KiCad · LTspice · MATLAB · Proteus</p></div>
+            <div><span class="skill-heading">HARDWARE & EMBEDDED</span><p id="skills-hardware">Microcontrollers · Sensors · PCB Prototyping</p></div>
+          </div>
+          <a class="text-link" id="about-github" href="https://github.com/" target="_blank" rel="noopener">Find me on GitHub <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <div class="contact-panel">
+          <div><div class="eyebrow">HAVE A QUESTION OR IDEA? <span class="eyebrow-line"></span></div><h2>Let's connect<span>.</span></h2><p>Interested in a project, collaboration or technical discussion? Get in touch.</p></div>
+          <a class="button button-primary" id="contact-email" href="mailto:hello@example.com">Send an email <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">⌁</span><span id="footer-name">YOUR NAME</span></a>
+      <span>BUILT WITH CURIOSITY & A LOT OF COFFEE</span>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      <span class="copyright">© <span id="current-year"></span> <span id="copyright-name">YOUR NAME</span></span>
+    </footer>
+  </div>
+</body>
+</html>

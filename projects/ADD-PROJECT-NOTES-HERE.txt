@@ -1,0 +1,3 @@
+Optional folder for your own project notes and working files.
+The published website reads its project descriptions from js/projects.js.
+Project images belong in assets/ and downloadable resources belong in files/.

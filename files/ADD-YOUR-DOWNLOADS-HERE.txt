@@ -1,0 +1,7 @@
+Place downloadable project files in a folder per project, for example:
+
+files/esp32-smart-meter/firmware.zip
+files/esp32-smart-meter/schematic.pdf
+files/esp32-smart-meter/kicad-files.zip
+
+Then add the exact relative paths to that project's resources array in js/projects.js.
