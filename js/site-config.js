@@ -5,10 +5,10 @@
 const SITE_CONFIG = {
   name: "SUDIP SAHA",
   role: "Electronics Engineering Portfolio",
-  intro: "A collection of electronics projects, experiments and designs — from the first schematic to the final working prototype.",
-  about: "I enjoy understanding how things work, turning concepts into practical circuits and documenting what I learn along the way. This space brings my experiments, designs and technical notes together.",
-  designSkills: "KiCad · LTspice · MATLAB · Proteus",
-  hardwareSkills: "Microcontrollers · Sensors · PCB Prototyping",
+  intro: "I design, build and experiment with electronic systems, embedded devices and hardware prototypes.",
+  about: "I am passionate about electronics, circuit design, embedded systems, PCB development and turning engineering concepts into practical working prototypes.",
+  designSkills: "KiCad · LTspice · MATLAB · Proteus · Psim · EasyEDA",
+  hardwareSkills: "PCB Prototyping · ESP32 · Raspberry Pi Pico 2W · Arduino UNO · Microcontrollers · Sensors",
   github: "https://github.com/HeatedWind",
   email: "sudipsahagaming@gmail.com"
 };
