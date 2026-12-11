@@ -1,0 +1,26 @@
+Category,Item / part,Specification stated in report,Notes
+PCB fabrication,Vero board,13 x 25 cm universal single-sided PCB; 2.54 mm hole pitch,Used for prototype stage
+PCB fabrication,Copper-clad board,Single-layer FR4 copper clad,PCB fabrication material
+PCB fabrication,Ferric chloride,Etching powder,Used for chemical etching
+Control supply,Micro USB supply module,5 V breadboard supply module,As listed
+Interconnect,Jumper wires,24 AWG; 150 mm; black/red set,As listed
+Interconnect,Screw terminal,XY350V-3.50 2-pin terminal block,As listed
+Interconnect,Male header,2.54 mm 1x40 pin straight strip,As listed
+Interconnect,Female header,2.54 mm 1x40 pin strip,As listed
+Thermal,Heatsink,Black butterfly heatsink,As listed
+Control,PWM generator,2-channel adjustable-frequency/duty PWM module,Test / implementation item listed
+Control,Raspberry Pi Pico 2W,RP2350 microcontroller board,Digital CC-CV control
+Magnetics,Flyback transformer,EE4215 core; Lp measured 2.07 mH; Ls reported as 0.069 mH in winding section; M 0.36 mH; K 0.94,Component table elsewhere prints Ls 69.56 mH and K 0.95; verify discrepancy
+Input,Electrolytic capacitor,470 uF 400 V,DC bus bulk capacitor
+Primary switch,W21NM60N,600 V N-channel MOSFET; STMicroelectronics,As listed
+Clamp / snubber,P6KE150CA / PKE150C TVS,150 V TVS designation in report,Part naming varies across report text
+Clamp / snubber,Series resistor,22 ohm,Report says added in series with TVS
+Clamp / snubber,RC snubber,10 ohm + 1 nF,Report says added across MOSFET during testing
+Input rectifier,1N5408RL,Standard recovery rectifier diode; 1 kV / 3 A as listed,Report states input rectifier configuration was modified during testing
+Output rectifier,MBR10150CT-G1,Dual Schottky rectifier; 150 V,As listed
+Monitoring,INA219,I2C bidirectional current / power monitor module,Used in firmware
+Gate drive,TLP350,Optically isolated MOSFET gate driver,250 ohm input resistor and 15 ohm gate resistor also mentioned
+Sensing,Current-sense resistor,0.22 ohm,As stated in sensing section
+Output filter,Power inductor,220 uH 2.4 A toroidal DIP inductor,As listed
+Output filter,Electrolytic capacitors,100 uF 50 V,Part number ERS1HM101F12OT-AISHI stated
+Other,Ceramic capacitor,1 nF,Also used in RC snubber per report
